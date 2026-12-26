@@ -1,0 +1,38 @@
+/* Colours and type for every page */
+:root{color-scheme:light;--ink:#212121;--head:#1b6a8f;--link:#0b6478;--grey:#f1f1f1;--rule:#d5d9db}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid #ffc36b;outline-offset:3px}
+h1,h2,h3,p,ul,ol{margin:0}
+
+/* Banner with the menu */
+header{background:#17516f url(banner.svg) center bottom/cover;color:#fff;min-height:330px;display:flex;flex-direction:column}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;padding:10px 28px}
+nav a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{text-decoration:underline}
+nav .site{font-size:21px;margin-right:auto}
+nav [aria-current]{font-weight:700}
+.title{padding:34px 20px 120px;text-align:center}
+.title h1{font-size:clamp(34px,5vw,52px);font-weight:300;line-height:1.15;text-wrap:balance}
+.title p{font-size:20px;margin-top:8px}
+
+/* Page body */
+section{padding:44px max(5vw,20px)}
+.in{max-width:1130px;margin:auto}
+.grey{background:var(--grey)}
+h2{color:var(--head);font-size:27px;font-weight:400;line-height:1.25;margin-bottom:14px}
+.in>h2:not(:first-child),.in>h3:not(:first-child){margin-top:38px}
+h3{font-size:18px;font-weight:700;margin-bottom:8px}
+p+p{margin-top:16px}
+ul,ol{padding-left:26px}ul{list-style:square}li{padding:5px 0 5px 4px}
+ol li{padding-block:9px}
+.links{display:inline-flex;flex-wrap:wrap;gap:0 14px}
+.about{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+.about img{display:block;width:100%;margin-bottom:18px}
+.contact{border-left:1px solid var(--rule);padding-left:28px;overflow-wrap:anywhere}
+.soft{color:#555}
+footer{padding:26px 20px;text-align:center;font-size:15px;color:#555}
+@media(max-width:760px){
+.about{grid-template-columns:minmax(0,1fr)}.contact{border-left:0;border-top:1px solid var(--rule);padding:22px 0 0}
+nav{gap:0 18px;padding:10px 20px}nav .site{flex-basis:100%}.title{padding:18px 20px 170px}}

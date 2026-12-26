@@ -1,26 +1,18 @@
 # My website
 
-- `index.html` is the whole site. Edit it on GitHub with the pencil icon.
-- `papers/` holds paper PDFs, `notes/` holds lecture notes, syllabi and homework.
+Live at https://mixalopoulosx-cmd.github.io
 
-## Post a PDF for an entry already on the site
-Upload it to the folder under the exact name used in `index.html`. Its link then appears by itself.
-
-| Entry | File name |
+| File | Page |
 |---|---|
-| Cointegration similarity | `papers/cointegration-similarity.pdf` |
-| Quantile ranges (JTSA) | `papers/quantile-ranges.pdf` |
-| Cube-root asymptotics | `papers/cube-root.pdf` |
-| Grid bootstrap | `papers/grid-bootstrap.pdf` |
-| Threshold CoVaR | `papers/threshold-covar.pdf` |
-| Debt and growth in Asia | `papers/debt-growth-asia.pdf` |
-| Empirical processes notes | `notes/empirical-processes.pdf` |
-| MATH201 notes, syllabus, homework | `notes/math201.pdf`, `notes/math201-syllabus.pdf`, `notes/math201-homework.pdf` |
-| ECON350 syllabus, homework | `notes/econ350-syllabus.pdf`, `notes/econ350-homework.pdf` |
-| Financial mathematics homework | `notes/financial-mathematics-homework.pdf` |
-| Macroeconomics homework | `notes/macroeconomics-homework.pdf` |
+| `index.html` | About Me |
+| `research.html` | Research |
+| `notes.html` | Lecture Notes |
+| `teaching.html` | Teaching |
+| `style.css` | Colours and fonts for all pages |
+| `banner.svg` | Picture at the top of every page |
 
-## Add a new entry
-In `index.html`, copy a whole `<li> ... </li>` block, change the text and the file name, then upload the PDF.
+- **Add a paper:** upload the PDF to `papers`, then copy one `<li> ... </li>` in `research.html` and change its text and file name.
+- **Replace a paper with a newer version:** upload it under the same file name.
+- **Add your photo:** upload it here as `photo.jpg`. It appears on the About Me page.
 
 Everything in this repository is public, and deleted files stay visible in its history.
